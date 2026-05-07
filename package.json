@@ -1,0 +1,24 @@
+{
+  "name": "google-notebooklm",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["rag", "notebooklm", "groq", "qdrant"],
+  "author": "",
+  "license": "ISC",
+  "description": "RAG-powered document Q&A app inspired by Google NotebookLM",
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.13.0",
+    "@xenova/transformers": "^2.17.2",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "groq-sdk": "^0.15.0",
+    "multer": "^1.4.5-lts.2",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^11.1.0"
+  }
+}
